@@ -1,16 +1,13 @@
-### Hi there, I'm [Thomas Bowen](https://www.linkedin.com/in/thomas-bowen-b5073990/) <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+### Hi there, I'm wondering cat <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 
 ![](https://visitor-badge.glitch.me/badge?page_id=ttbowen.ttbowen)
 [![Github](https://img.shields.io/github/followers/ttbowen?label=Follow&style=social)](https://github.com/ttbowen)
 
 ### 🧑 About Me:
 
-- 🔭 I’m currently working on [Mr. Whale](https://github.com/mrwhale-io/mrwhale) and [Indie Cake](https://github.com/indie-cake)
-- 🌱 I’m currently learning about ActivityPub
-- 👯 I’m looking to collaborate on a project.
+- 🔭 I’m currently working on [Indie Cake](https://github.com/indie-cake)
 - 💬 Ask me about TypeScript/JavaScript.
-- 📫 How to reach me: ttbowen11@hotmail.co.uk
-- 😄 Pronouns: He/Him
+- 😄 Pronouns: They/Them
 
 ### 🧰 Languages and Tools:
 
