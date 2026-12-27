@@ -15,8 +15,6 @@ Jump into a random mix of community-made microgames and see how long you can kee
 
 Want to make one? Start with a template like Snake, tweak the HTML and JavaScript, and play your changes in the live preview. You can add your own art and sounds before sharing your game with the community.
 
-I’m planning guided challenges and visual tools to help beginners make their first game.
-
 [Creator docs](https://indiecake.com/creators/docs) · [About Indie Cake](https://indiecake.com/about)
 
 ### 🧰 Languages and Tools:
