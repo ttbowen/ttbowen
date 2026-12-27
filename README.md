@@ -5,9 +5,17 @@
 
 ### About Me:
 
-- 🔭 I’m building [Indie Cake](https://github.com/indie-cake), a place to make, share and play bite-sized browser games.
-- 💬 Ask me about TypeScript/JavaScript.
-- 😄 Pronouns: They/Them
+> I'm a full-stack developer who enjoys building interactive web experiences, developer tools and games. I'm currently exploring how to make game creation more accessible through Indie Cake.
+
+```ts
+const wonderingCat = {
+  pronouns: ["They", "Them"],
+  currentlyBuilding: "Indie Cake",
+  favouriteLanguage: "TypeScript",
+  interests: ["Game Development", "Creative Coding", "Web Technologies"],
+  companion: "🐈‍⬛",
+};
+```
 
 ### 🍰 Indie Cake
 
