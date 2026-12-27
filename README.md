@@ -1,34 +1,58 @@
-### Hi there, I'm wondering cat <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+### Hi there, I'm wondering cat 🐈‍⬛
 
-![](https://visitor-badge.glitch.me/badge?page_id=ttbowen.ttbowen)
-[![Github](https://img.shields.io/github/followers/ttbowen?label=Follow&style=social)](https://github.com/ttbowen)
+![Profile views](https://komarev.com/ghpvc/?username=ttbowen&color=6e40c9&style=flat)
+[![GitHub followers](https://img.shields.io/github/followers/ttbowen?label=Follow&style=social)](https://github.com/ttbowen)
 
-### 🧑 About Me:
+### About Me:
 
-- 🔭 I’m currently working on [Indie Cake](https://github.com/indie-cake)
+- 🔭 I’m building [Indie Cake](https://github.com/indie-cake), a place to make, share and play bite-sized browser games.
 - 💬 Ask me about TypeScript/JavaScript.
 - 😄 Pronouns: They/Them
 
+### 🍰 Indie Cake
+
+Jump into a random mix of community-made microgames and see how long you can keep your streak going. The longer you last, the harder the games get.
+
+Want to make one? Start with a template like Snake, tweak the HTML and JavaScript, and play your changes in the live preview. You can add your own art and sounds before sharing your game with the community.
+
+I’m planning guided challenges and visual tools to help beginners make their first game.
+
+[Creator docs](https://indiecake.com/creators/docs) · [About Indie Cake](https://indiecake.com/about)
+
 ### 🧰 Languages and Tools:
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/dotnet/dotnet.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/csharp/csharp.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/vue/vue.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/angular/angular.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178CE?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=flat&logo=reactrouter&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=black) ![CodeMirror](https://img.shields.io/badge/CodeMirror-D30707?style=flat&logo=codemirror&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-333333?style=flat&logo=express&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-42526E?style=flat) ![Passport.js](https://img.shields.io/badge/Passport.js-147943?style=flat&logo=passport&logoColor=white)
+
+**Data**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-326690?style=flat&logo=sequelize&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-AD2027?style=flat&logo=redis&logoColor=white)
+
+**Testing and code quality**
+
+![Supertest](https://img.shields.io/badge/Supertest-42526E?style=flat) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat&logo=eslint&logoColor=white) ![Prettier](https://img.shields.io/badge/Prettier-29364A?style=flat&logo=prettier&logoColor=white)
+
+**Development and deployment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![npm workspaces](https://img.shields.io/badge/npm%20workspaces-CB3837?style=flat&logo=npm&logoColor=white) ![Turborepo](https://img.shields.io/badge/Turborepo-292929?style=flat&logo=turborepo&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-1769AA?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2059AD?style=flat&logo=githubactions&logoColor=white) ![Caddy](https://img.shields.io/badge/Caddy-176046?style=flat)
+
+**Other experience**
+
+![C#](https://img.shields.io/badge/C%23-68217A?style=flat) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![Vue](https://img.shields.io/badge/Vue-267655?style=flat&logo=vuedotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-C3002F?style=flat&logo=angular&logoColor=white)
 
 ### ⚡ Recent Activity
 
+[![My GitHub contribution graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ttbowen&theme=tokyo-night&hide_border=true)](https://github.com/ttbowen#year-list-container)
+
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/mrwhale-io/mrwhale/pull/3) in [mrwhale-io/mrwhale](https://github.com/mrwhale-io/mrwhale)
-2. 🗣 Commented on [#2](https://github.com/mrwhale-io/mrwhale/issues/2) in [mrwhale-io/mrwhale](https://github.com/mrwhale-io/mrwhale)
-3. 🗣 Commented on [#2](https://github.com/mrwhale-io/mrwhale/issues/2) in [mrwhale-io/mrwhale](https://github.com/mrwhale-io/mrwhale)
+[See my public activity on GitHub](https://github.com/ttbowen#js-contribution-activity)
 <!--END_SECTION:activity-->
-
-### 🏆 GitHub Statistics
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=ttbowen&show_icons=true&theme=blueberry" alt="ttbowen's GitHub stats" />
